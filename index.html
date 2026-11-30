@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MOKA Café | Coffee & More</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#home" class="logo">MOKA<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="მენიუს გახსნა">
+            ☰
+        </button>
+
+        <nav class="navigation" id="navigation">
+            <a href="#home">მთავარი</a>
+            <a href="#about">ჩვენ შესახებ</a>
+            <a href="#menu">მენიუ</a>
+            <a href="#contact">კონტაქტი</a>
+        </nav>
+
+        <a href="#reservation" class="header-button">დაჯავშნე მაგიდა</a>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <span class="small-title">WELCOME TO MOKA</span>
+
+                <h1>ყოველი დღე იწყება <span>კარგი ყავით.</span></h1>
+
+                <p>
+                    აღმოაჩინე ყავის განსაკუთრებული გემო,
+                    მყუდრო გარემო და დაუვიწყარი მომენტები.
+                </p>
+
+                <a href="#menu" class="main-button">ჩვენი მენიუ →</a>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000"
+                    alt="ახლად მომზადებული ყავა"
+                >
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="features">
+            <div>
+                <span>☕</span>
+                <h3>ხარისხიანი ყავა</h3>
+                <p>შერჩეული ყავის მარცვლები</p>
+            </div>
+
+            <div>
+                <span>🥐</span>
+                <h3>ახალი დესერტები</h3>
+                <p>ყოველდღიურად მომზადებული</p>
+            </div>
+
+            <div>
+                <span>🤎</span>
+                <h3>მყუდრო გარემო</h3>
+                <p>ადგილი სასიამოვნო დროისთვის</p>
+            </div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about" id="about">
+
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1000"
+                    alt="კაფეს ინტერიერი"
+                >
+            </div>
+
+            <div class="about-content">
+                <span class="small-title">OUR STORY</span>
+                <h2>პატარა სივრცე, დიდი გემო.</h2>
+
+                <p>
+                    MOKA არის ადგილი მათთვის, ვისაც უყვარს
+                    ხარისხიანი ყავა, სასიამოვნო მუსიკა და
+                    თბილი გარემო.
+                </p>
+
+                <p>
+                    ჩვენ გვჯერა, რომ პატარა დეტალებს
+                    დიდი მნიშვნელობა აქვს.
+                </p>
+
+                <a href="#contact" class="text-link">გაიგე მეტი →</a>
+            </div>
+
+        </section>
+
+
+        <!-- MENU -->
+        <section class="menu-section" id="menu">
+
+            <div class="section-heading">
+                <span class="small-title">OUR MENU</span>
+                <h2>აირჩიე შენი ფავორიტი</h2>
+                <p>შექმენი შენი იდეალური ყავის მომენტი.</p>
+            </div>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">ყველა</button>
+                <button class="filter" data-filter="coffee">ყავა</button>
+                <button class="filter" data-filter="dessert">დესერტი</button>
+                <button class="filter" data-filter="other">სხვა</button>
+            </div>
+
+            <div class="products">
+
+                <article class="product" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="კაპუჩინო">
+                    <div class="product-info">
+                        <h3>კაპუჩინო</h3>
+                        <p>ნაზი რძის ქაფი და არომატული ესპრესო.</p>
+                        <div class="product-bottom">
+                            <strong>8 ₾</strong>
+                            <button class="add-button" data-name="კაპუჩინო">+ დამატება</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600" alt="ლატე">
+                    <div class="product-info">
+                        <h3>ლატე</h3>
+                        <p>რბილი გემო და იდეალური ტექსტურა.</p>
+                        <div class="product-bottom">
+                            <strong>9 ₾</strong>
+                            <button class="add-button" data-name="ლატე">+ დამატება</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product" data-category="dessert">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600" alt="დესერტი">
+                    <div class="product-info">
+                        <h3>ჩიზქეიქი</h3>
+                        <p>ნაზი და გემრიელი დესერტი.</p>
+                        <div class="product-bottom">
+                            <strong>12 ₾</strong>
+                            <button class="add-button" data-name="ჩიზქეიქი">+ დამატება</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product" data-category="other">
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="დონატი">
+                    <div class="product-info">
+                        <h3>დონატი</h3>
+                        <p>ტკბილი სიამოვნება ყოველი დღისთვის.</p>
+                        <div class="product-bottom">
+                            <strong>7 ₾</strong>
+                            <button class="add-button" data-name="დონატი">+ დამატება</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="cart">
+                <span>🛍️ კალათა:</span>
+                <strong id="cartCount">0</strong>
+                <span>პროდუქტი</span>
+            </div>
+
+        </section>
+
+
+        <!-- RESERVATION -->
+        <section class="reservation" id="reservation">
+
+            <div class="reservation-content">
+                <span class="small-title">BOOK YOUR TABLE</span>
+                <h2>დაგვესტუმრე!</h2>
+                <p>შეავსე ფორმა და გამოხატე სურვილი მაგიდის დასაჯავშნად.</p>
+
+                <form id="bookingForm">
+
+                    <input type="text" id="guestName"
+                        placeholder="შენი სახელი" required>
+
+                    <input type="tel" id="guestPhone"
+                        placeholder="ტელეფონის ნომერი" required>
+
+                    <input type="date" id="bookingDate" required>
+
+                    <button type="submit" class="main-button">
+                        დაჯავშნის მოთხოვნა
+                    </button>
+
+                </form>
+
+                <p id="formMessage" class="form-message"></p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <a href="#home" class="logo footer-logo">MOKA<span>.</span></a>
+        <p>კარგი ყავა, კარგი განწყობა და კარგი დღე.</p>
+        <p>თბილისი, საქართველო</p>
+        <p class="copyright">© 2026 MOKA Café. ყველა უფლება დაცულია.</p>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
